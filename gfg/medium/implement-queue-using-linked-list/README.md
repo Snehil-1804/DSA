@@ -11,7 +11,7 @@ _Description not available._
 **Language:** Python  
 **Runtime:** 0.06 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-26T09:07:40.675Z  
+**Submitted:** 2026-12-27T13:51:38.790Z  
 
 ```py
 ''' Structure of Linked List Node
